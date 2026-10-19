@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.twotheg.academyfind",
+        "sha256_cert_fingerprints": ["0E:4D:2C:59:3D:09:9A:FF:29:BA:EB:EF:3C:95:EC:2A:87:7E:68:C8:E6:E4:F5:E0:7B:5D:B6:60:CD:98:78:7F"]
+      }
+    }]
