@@ -1,8 +1,18 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.twotheg.academyfind",
-        "sha256_cert_fingerprints": ["0E:4D:2C:59:3D:09:9A:FF:29:BA:EB:EF:3C:95:EC:2A:87:7E:68:C8:E6:E4:F5:E0:7B:5D:B6:60:CD:98:78:7F"]
-      }
-    }]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.twotheg.academyfind",
+      "sha256_cert_fingerprints": [
+        "0E:4D:2C:59:3D:09:9A:FF:29:BA:EB:EF:3C:95:EC:2A:87:7E:68:C8:E6:E4:F5:E0:7B:5D:B6:60:CD:98:78:7F",
+        "95:3A:B7:3D:DD:CC:41:01:F1:29:0C:2C:6B:0B:9A:C5:F3:CC:3F:96:6A:19:B5:B4:10:9F:D4:90:68:E0:2B:84",
+        "8A:10:12:D9:FF:4E:95:9E:FC:4C:EB:91:25:DE:51:F3:82:FE:EF:58:65:52:5D:34:3A:FA:E7:13:A8:80:1E:C9",
+        "78:10:95:57:10:10:BD:28:A4:65:E7:8F:25:BE:20:E7:6C:55:CF:AD:ED:7E:61:12:79:07:D9:78:DC:89:46:92"
+      ]
+    }
+  }
+]
